@@ -38,7 +38,7 @@ GitHub Wikilink tests
 
 
 ```
-[[___a__b __c__d_|https://example.org]]
+[[___a__b __c__d_|https://example.org]] - [[wi`th|https://example.org]]
 ```
 
-[[___a__b __c__d_|https://example.org]]
+[[___a__b __c__d_|https://example.org]] - [[wi`th|https://example.org]]
